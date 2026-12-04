@@ -68,7 +68,7 @@
         "ghostwriter/phpunit-assertions": "^0.1.1",
         "mockery/mockery": "^1.6.15",
         "nikic/php-parser": "^5.10.0",
-        "phpunit/phpunit": "^13.3.3"
+        "phpunit/phpunit": "^13.5.0"
     },
     "replace": {
         "atproto/atproto": "*"
