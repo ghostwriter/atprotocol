@@ -16,4 +16,4 @@ permissions: {}
 
 jobs:
   automation:
-    uses: ghostwriter/compliance/.github/workflows/automation.yml@77b0ea434ca66e4f46a03c8ab1865150c0ae8f73 # v1
+    uses: ghostwriter/compliance/.github/workflows/automation.yml@fc78ae3c9e89a9948f34e15d341c10507167b1ad # v1
