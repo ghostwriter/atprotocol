@@ -58,7 +58,7 @@
         "ghostwriter/json": "^3.0.3",
         "ghostwriter/option": "^2.0.0",
         "ghostwriter/result": "^2.0.0",
-        "ghostwriter/uuid": "^1.0.3"
+        "ghostwriter/uuid": "^1.0.4"
     },
     "require-dev": {
         "ext-xdebug": "*",
