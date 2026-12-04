@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "5f7fbaa2269e1db6f49d394ece19f36b",
+    "content-hash": "d93c46d1012fb18839b3d8b3fb1282f9",
     "packages": [
         {
             "name": "ghostwriter/case-converter",
@@ -1819,12 +1819,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ghostwriter/coding-standard.git",
-                "reference": "263e1a52572f452bed867554b2ccd8024877bc54"
+                "reference": "26aac0bd9386b7e7327ad34912ac0ccee7da3c63"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ghostwriter/coding-standard/zipball/263e1a52572f452bed867554b2ccd8024877bc54",
-                "reference": "263e1a52572f452bed867554b2ccd8024877bc54",
+                "url": "https://api.github.com/repos/ghostwriter/coding-standard/zipball/26aac0bd9386b7e7327ad34912ac0ccee7da3c63",
+                "reference": "26aac0bd9386b7e7327ad34912ac0ccee7da3c63",
                 "shasum": ""
             },
             "require": {
@@ -1879,10 +1879,10 @@
                 "pestphp/pest": "*"
             },
             "require-dev": {
-                "boundwize/structarmed": "^0.17.2",
+                "boundwize/structarmed": "^0.22.11",
                 "ghostwriter/phpunit-assertions": "^0.1.1",
                 "mockery/mockery": "^1.6.15",
-                "phpunit/phpunit": "^13.3.3"
+                "phpunit/phpunit": "^13.4.8"
             },
             "default-branch": true,
             "type": "library",
@@ -1934,7 +1934,8 @@
                     "type": "paypal"
                 }
             ],
-            "time": "2026-09-09T16:31:38+00:00"
+            "time": "2026-11-25T20:57:23+00:00",
+            "published-time": "2026-11-25T20:58:38+00:00"
         },
         {
             "name": "ghostwriter/filesystem",
@@ -4196,5 +4197,5 @@
     "platform-overrides": {
         "php": "8.4.999"
     },
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
